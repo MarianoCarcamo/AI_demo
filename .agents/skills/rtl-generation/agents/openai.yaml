@@ -1,0 +1,3 @@
+display_name: RTL Generation
+short_description: Disciplined ASIC RTL implementation flow.
+default_prompt: Use this skill to implement synthesizable RTL after restating the spec and proposing microarchitecture.

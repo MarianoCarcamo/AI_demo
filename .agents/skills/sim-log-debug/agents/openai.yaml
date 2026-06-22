@@ -1,0 +1,3 @@
+display_name: Simulation Log Debug
+short_description: Root-cause ASIC simulation failures.
+default_prompt: Use this skill to debug simulation logs and separate primary failures from cascaded errors.

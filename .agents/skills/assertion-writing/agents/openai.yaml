@@ -1,0 +1,3 @@
+display_name: Assertion Writing
+short_description: Write focused SystemVerilog Assertions.
+default_prompt: Use this skill to propose or implement SVA for RTL protocols and reset behavior.

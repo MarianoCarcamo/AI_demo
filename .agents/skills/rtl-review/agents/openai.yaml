@@ -1,0 +1,3 @@
+display_name: RTL Review
+short_description: Senior ASIC RTL review checklist.
+default_prompt: Use this skill to review RTL changes like a senior ASIC design reviewer.
